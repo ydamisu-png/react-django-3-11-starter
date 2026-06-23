@@ -1,4 +1,7 @@
-﻿# react-django-starter
+﻿# react-django-3-11-starter
+
+> **Originally:** `3-11-react-django`
+
 
 A professional software project built with **General**.
 
@@ -13,3 +16,4 @@ Install dependencies and follow framework-specific instructions to run locally.
 
 ## License
 See repository for license details.
+
